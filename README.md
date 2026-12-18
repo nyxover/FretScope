@@ -76,3 +76,7 @@ Source/
 ## Technologies
 
 [JUCE](https://juce.com) 8, C++17, CMake.
+
+## Soutien
+
+☕ Soutenir le projet : https://ko-fi.com/nyxover
